@@ -10,7 +10,7 @@ Este projeto tem como objetivo analisar dados de uma escola, explorando informa�
 - Jupyter Notebook
 
 ## Estrutura do projeto
-- `analise_escola.ipynb` → notebook principal com os gráficos e análises
+- `analise_escola.py` → notebook principal com os gráficos e análises
 - `dados/` → arquivos CSV com os dados brutos
 
 ## Exemplos de Análises
